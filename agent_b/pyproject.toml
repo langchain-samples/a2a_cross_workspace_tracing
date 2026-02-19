@@ -1,0 +1,11 @@
+[project]
+name = "agent-b"
+version = "0.1.0"
+description = "Agent B - A2A callee with distributed tracing support"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.10",
+    "langchain-openai>=1.1.10",
+    "langgraph-cli[inmem]>=0.4.12",
+    "langsmith>=0.7.4",
+]
